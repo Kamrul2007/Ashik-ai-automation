@@ -1,0 +1,26 @@
+
+.home-hover:hover {
+    border-bottom: 1px solid blue;
+}
+
+.tag-hover:hover {
+    border-bottom: 1px solid white;
+}
+
+
+.hero {
+    background-image: url(./src/hero-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    height: auto;
+}
+
+.name {
+    font-size: clamp(20px, 20vw, 62px);
+}
+
+.line {
+    width: 100px;
+    height: 2px;
+    background-color: blue;
+} 
